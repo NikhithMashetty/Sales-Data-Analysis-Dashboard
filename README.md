@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# 📊 Sales Data Analysis Dashboard | Python • Streamlit • EDA • Business Intelligence
+# 📊 Sales Data Analysis Dashboard | Python • Streamlit • EDA • Business Intelligencee
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)
