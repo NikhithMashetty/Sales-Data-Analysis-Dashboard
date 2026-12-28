@@ -5,7 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import os
 
-# Set page configurations
+# Set page configurationss
 st.set_page_config(
     page_title="Sales Data Analysis Dashboard",
     page_icon="📊",
